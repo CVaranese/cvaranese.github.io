@@ -8,9 +8,9 @@ comments: false
 
 Hello! Thank you for visiting my page.
 
-I am a software engineer based in Phoenix, AZ. For the past five years I have worked on healthcare systems that
-submit millions of Medicaid claims a month to 14 states. More recently I build AI agent tooling (MCP servers, agent
-skills and guardrails) so that engineers can use coding agents safely on regulated data.
+I am a software engineer. For the past five years I have worked on healthcare systems that submit millions of
+Medicaid claims a month to 14 states. More recently I build AI agent tooling (MCP servers, agent skills and
+guardrails) so that engineers can use coding agents safely on regulated data.
 
 Outside of work I build things with AI coding agents and spend most of the effort on checking their output: tests
 against ground truth, telemetry, and rules enforced in code. The [projects page]({{ site.url }}/projects/) has the
